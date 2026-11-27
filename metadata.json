@@ -1,0 +1,6 @@
+{
+  "name": "QA Store",
+  "description": "Aplicativo de E-commerce projetado para aulas práticas de automação de testes mobile com Appium, com login simulado, catálogo pesquisável, carrinho, detalhes e ambiente de testes configurável.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
